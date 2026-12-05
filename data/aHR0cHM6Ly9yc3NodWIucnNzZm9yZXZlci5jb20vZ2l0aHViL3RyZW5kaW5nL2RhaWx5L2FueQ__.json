@@ -1,0 +1,205 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "Infisical/infisical",
+      "link": "https://github.com/Infisical/infisical",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5\" referrerpolicy=\"no-referrer\"><br>Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.<br><br>Language: TypeScript<br>Stars: 31788<br>Forks: 2671",
+      "contentSnippet": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\nLanguage: TypeScript\nStars: 31788\nForks: 2671",
+      "creator": "Infisical",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "jundot/omlx",
+      "link": "https://github.com/jundot/omlx",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/7bd897b6891f46f5ab9436945d7f77ac86eb1d82910024c15e0b1dc6e1c6cd6d/jundot/omlx\" referrerpolicy=\"no-referrer\"><br>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar<br><br>Language: Python<br>Stars: 24395<br>Forks: 2311",
+      "contentSnippet": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar\nLanguage: Python\nStars: 24395\nForks: 2311",
+      "creator": "jundot",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/15af3f5d40dff0ab3727e0ab1a99233b2848262da0f1cf5e45da84360ee2d987/unslothai/unsloth\" referrerpolicy=\"no-referrer\"><br>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.<br><br>Language: Python<br>Stars: 81083<br>Forks: 7630",
+      "contentSnippet": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.\nLanguage: Python\nStars: 81083\nForks: 7630",
+      "creator": "unslothai",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/6f4fa32b9631aa172a0a334145444c0b519c16a5a29151055fc0fa036a039a1b/mattpocock/skills\" referrerpolicy=\"no-referrer\"><br>Skills for Real Engineers. Straight from my .agents directory.<br><br>Language: Shell<br>Stars: 340263<br>Forks: 28831",
+      "contentSnippet": "Skills for Real Engineers. Straight from my .agents directory.\nLanguage: Shell\nStars: 340263\nForks: 28831",
+      "creator": "mattpocock",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ddbe1a5573c6ad770d53bd5d20843a30d07ebb72ff9fda12977239ac3610e124/bitcoin/bitcoin\" referrerpolicy=\"no-referrer\"><br>Bitcoin Core integration/staging tree<br><br>Language: C++<br>Stars: 91238<br>Forks: 39612",
+      "contentSnippet": "Bitcoin Core integration/staging tree\nLanguage: C++\nStars: 91238\nForks: 39612",
+      "creator": "bitcoin",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Niko1221/Strata",
+      "link": "https://github.com/Niko1221/Strata",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/319aee429c2249d7c05472d4e8deee2bca16b3d656a2bc284f296662e00bdfc0/Niko1221/Strata\" referrerpolicy=\"no-referrer\"><br>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.<br><br>Language: C++<br>Stars: 51770<br>Forks: 5958",
+      "contentSnippet": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.\nLanguage: C++\nStars: 51770\nForks: 5958",
+      "creator": "Niko1221",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "ggml-org/llama.cpp",
+      "link": "https://github.com/ggml-org/llama.cpp",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57\" referrerpolicy=\"no-referrer\"><br>LLM inference in C/C++<br><br>Language: C++<br>Stars: 137524<br>Forks: 26615",
+      "contentSnippet": "LLM inference in C/C++\nLanguage: C++\nStars: 137524\nForks: 26615",
+      "creator": "ggml-org",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://avatars.githubusercontent.com/u/126759922?s=400&amp;v=4\" referrerpolicy=\"no-referrer\"><br>Cursor plugin specification and official plugins<br><br>Language: TypeScript<br>Stars: 21843<br>Forks: 2710",
+      "contentSnippet": "Cursor plugin specification and official plugins\nLanguage: TypeScript\nStars: 21843\nForks: 2710",
+      "creator": "cursor",
+      "summaries": {
+        "zh": "该项目主要提供Cursor插件规范及官方插件，使用TypeScript语言编写。项目在GitHub上已获得16,866个星标和1,828个分叉。",
+        "en": "The \"cursor/plugins\" GitHub repository provides the official specifications and plugins for Cursor. Developed using TypeScript, the project is highly popular within the developer community, boasting over 16,800 stars and 1,800 forks."
+      },
+      "summary": "该项目主要提供Cursor插件规范及官方插件，使用TypeScript语言编写。项目在GitHub上已获得16,866个星标和1,828个分叉。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 17958<br>Forks: 1288",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 17958\nForks: 1288",
+      "creator": "thesysdev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Alishahryar1/free-claude-code",
+      "link": "https://github.com/Alishahryar1/free-claude-code",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/25026064c24cf20e462ec8ec3bb485d4cc8ed3dafecb08c126be3a974d0a8863/Alishahryar1/free-claude-code\" referrerpolicy=\"no-referrer\"><br>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)<br><br>Language: Python<br>Stars: 77073<br>Forks: 12014",
+      "contentSnippet": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)\nLanguage: Python\nStars: 77073\nForks: 12014",
+      "creator": "Alishahryar1",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "figma/mcp-server-guide",
+      "link": "https://github.com/figma/mcp-server-guide",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/5c00b7980ba8eeb96f3fb5032b82acb33b173ccb3b2ae20b32c210eb3b5b55c0/figma/mcp-server-guide\" referrerpolicy=\"no-referrer\"><br>A guide on how to use the Figma MCP server<br><br>Language: Python<br>Stars: 2340<br>Forks: 257",
+      "contentSnippet": "A guide on how to use the Figma MCP server\nLanguage: Python\nStars: 2340\nForks: 257",
+      "creator": "figma",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/9f0b9e1ef6e34d318dbde0a7638c48654f19704e16daa6efe54ba18b6219011a/ChromeDevTools/chrome-devtools-mcp\" referrerpolicy=\"no-referrer\"><br>Chrome DevTools for coding agents<br><br>Language: TypeScript<br>Stars: 60893<br>Forks: 4988",
+      "contentSnippet": "Chrome DevTools for coding agents\nLanguage: TypeScript\nStars: 60893\nForks: 4988",
+      "creator": "ChromeDevTools",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ad00f3a9942ef95a14459d717427288d0984c6a7a772c4fd9922a780f14fb501/VoltAgent/awesome-design-md\" referrerpolicy=\"no-referrer\"><br>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.<br><br>Language: Unknown<br>Stars: 134452<br>Forks: 14745",
+      "contentSnippet": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\nLanguage: Unknown\nStars: 134452\nForks: 14745",
+      "creator": "VoltAgent",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "ArnasDon/wacrm",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/a8d76e52a0d53332dce31edaf1ebf0c23d20023fbf8a9a3b4b995dea4986c5bc/ArnasDon/wacrm\" referrerpolicy=\"no-referrer\"><br>Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.<br><br>Language: TypeScript<br>Stars: 3178<br>Forks: 7300",
+      "contentSnippet": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.\nLanguage: TypeScript\nStars: 3178\nForks: 7300",
+      "creator": "ArnasDon",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T17:58:09.589Z"
+}

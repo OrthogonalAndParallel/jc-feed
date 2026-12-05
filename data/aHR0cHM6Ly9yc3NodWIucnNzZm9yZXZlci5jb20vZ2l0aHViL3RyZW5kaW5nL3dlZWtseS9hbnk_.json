@@ -1,0 +1,191 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "anthropics/formal-math",
+      "link": "https://github.com/anthropics/formal-math",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/43acb0cda4432cb05e078f4c898cd13229d1d6b578dc520b47964607c7febd9f/anthropics/formal-math\" referrerpolicy=\"no-referrer\"><br><br><br>Language: Lean<br>Stars: 1999<br>Forks: 258",
+      "contentSnippet": "Language: Lean\nStars: 1999\nForks: 258",
+      "creator": "anthropics",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "p-e-w/heretic",
+      "link": "https://github.com/p-e-w/heretic",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/dad37c493934ed36e0937421ff668a45e533b2c2f033b081398ceed6d6cd25d3/p-e-w/heretic\" referrerpolicy=\"no-referrer\"><br>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more<br><br>Language: Python<br>Stars: 45653<br>Forks: 8708",
+      "contentSnippet": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more\nLanguage: Python\nStars: 45653\nForks: 8708",
+      "creator": "p-e-w",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ad00f3a9942ef95a14459d717427288d0984c6a7a772c4fd9922a780f14fb501/VoltAgent/awesome-design-md\" referrerpolicy=\"no-referrer\"><br>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.<br><br>Language: Unknown<br>Stars: 134452<br>Forks: 14745",
+      "contentSnippet": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.\nLanguage: Unknown\nStars: 134452\nForks: 14745",
+      "creator": "VoltAgent",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "mvanhorn/last30days-skill",
+      "link": "https://github.com/mvanhorn/last30days-skill",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/9404e92f990c2c8246f534375fd5732399660cb2145c07876c2d230c31bcfd8e/mvanhorn/last30days-skill\" referrerpolicy=\"no-referrer\"><br>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.<br><br>Language: Python<br>Stars: 80993<br>Forks: 7523",
+      "contentSnippet": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\nLanguage: Python\nStars: 80993\nForks: 7523",
+      "creator": "mvanhorn",
+      "summaries": {
+        "zh": "该项目是一个基于 Python 的 AI 代理技能，能够跨 Reddit、X、YouTube、HN、Polymarket 及全网调研特定主题，并生成基于事实的综合摘要。该项目在 GitHub 上热度极高，已获得超过 6.9 万星标。",
+        "en": "The \"mvanhorn/last30days-skill\" repository features an AI agent skill that researches topics across multiple platforms, including Reddit, X, YouTube, Hacker News, Polymarket, and the web, to produce grounded summaries. Written in Python, the project has achieved significant popularity on GitHub, accumulating over 69,000 stars and 6,200 forks."
+      },
+      "summary": "该项目是一个基于 Python 的 AI 代理技能，能够跨 Reddit、X、YouTube、HN、Polymarket 及全网调研特定主题，并生成基于事实的综合摘要。该项目在 GitHub 上热度极高，已获得超过 6.9 万星标。"
+    },
+    {
+      "title": "zhouxiaoka/autoclip",
+      "link": "https://github.com/zhouxiaoka/autoclip",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f881ca8574f607138ef877a8883a08a461cab5b8d88a0d64cf121f94f3c92c44/zhouxiaoka/autoclip\" referrerpolicy=\"no-referrer\"><br>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。<br><br>Language: Python<br>Stars: 22308<br>Forks: 3103",
+      "contentSnippet": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。\nLanguage: Python\nStars: 22308\nForks: 3103",
+      "creator": "zhouxiaoka",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "link": "https://github.com/cathrynlavery/diagram-design",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/5dd6e0b6bbf0aef30a874a75c091cf9365236d6588a4d90dff035d5f1cc0a82f/cathrynlavery/diagram-design\" referrerpolicy=\"no-referrer\"><br>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.<br><br>Language: HTML<br>Stars: 79481<br>Forks: 5572",
+      "contentSnippet": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.\nLanguage: HTML\nStars: 79481\nForks: 5572",
+      "creator": "cathrynlavery",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "stablyai/orca",
+      "link": "https://github.com/stablyai/orca",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/5dc368d3fe66577eba158df40067633826cbc841cffeacf9e3871b9084971779/stablyai/orca\" referrerpolicy=\"no-referrer\"><br>Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.<br><br>Language: TypeScript<br>Stars: 157968<br>Forks: 10180",
+      "contentSnippet": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.\nLanguage: TypeScript\nStars: 157968\nForks: 10180",
+      "creator": "stablyai",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/3e759b3fea9b37f3177e08efbda301563b81421f5530afc059f3e9c63ed34bf1/obra/superpowers\" referrerpolicy=\"no-referrer\"><br>An agentic skills framework &amp; software development methodology that works.<br><br>Language: Shell<br>Stars: 333195<br>Forks: 29869",
+      "contentSnippet": "An agentic skills framework & software development methodology that works.\nLanguage: Shell\nStars: 333195\nForks: 29869",
+      "creator": "obra",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "google-labs-code/stitch-skills",
+      "link": "https://github.com/google-labs-code/stitch-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/90e81e3a7a6838543edfde9e5fbad065dea68f78c8e5e2c4d56c687e9e3ec5b4/google-labs-code/stitch-skills\" referrerpolicy=\"no-referrer\"><br>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.<br><br>Language: TypeScript<br>Stars: 16681<br>Forks: 1916",
+      "contentSnippet": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.\nLanguage: TypeScript\nStars: 16681\nForks: 1916",
+      "creator": "google-labs-code",
+      "summaries": {
+        "zh": "google-labs-code/stitch-skills 是一个基于 TypeScript 的 Agent Skills 库，专为 Stitch MCP 服务器设计。该项目遵循 Agent Skills 开放标准，能够与 Antigravity、Gemini CLI、Claude Code 及 Cursor 等编程代理兼容。目前该项目在 GitHub 上已获得超过 1 万星标，显示出较高的社区关注度。",
+        "en": "The repository `google-labs-code/stitch-skills` provides a library of Agent Skills designed for use with the Stitch MCP server. Following the Agent Skills open standard, the library ensures compatibility with various coding agents, including Antigravity, Gemini CLI, Claude Code, and Cursor. Written in TypeScript, the project has gained significant traction on GitHub, accumulating over 10,000 stars and 1,300 forks."
+      },
+      "summary": "google-labs-code/stitch-skills 是一个基于 TypeScript 的 Agent Skills 库，专为 Stitch MCP 服务器设计。该项目遵循 Agent Skills 开放标准，能够与 Antigravity、Gemini CLI、Claude Code 及 Cursor 等编程代理兼容。目前该项目在 GitHub 上已获得超过 1 万星标，显示出较高的社区关注度。"
+    },
+    {
+      "title": "yc-software/qm",
+      "link": "https://github.com/yc-software/qm",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/7a3a5342fd4984c151ce8aae914a3a0bba197db6211a389b8c744a0f9a784093/yc-software/qm\" referrerpolicy=\"no-referrer\"><br>Multiplayer agent harness for teams<br><br>Language: TypeScript<br>Stars: 16342<br>Forks: 2026",
+      "contentSnippet": "Multiplayer agent harness for teams\nLanguage: TypeScript\nStars: 16342\nForks: 2026",
+      "creator": "yc-software",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://avatars.githubusercontent.com/u/126759922?s=400&amp;v=4\" referrerpolicy=\"no-referrer\"><br>Cursor plugin specification and official plugins<br><br>Language: TypeScript<br>Stars: 21843<br>Forks: 2710",
+      "contentSnippet": "Cursor plugin specification and official plugins\nLanguage: TypeScript\nStars: 21843\nForks: 2710",
+      "creator": "cursor",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 17958<br>Forks: 1288",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 17958\nForks: 1288",
+      "creator": "thesysdev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "mjmirza/app-store-compliance",
+      "link": "https://github.com/mjmirza/app-store-compliance",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/1a07e4a8f1b2b19da292b671e692db00e464a7012bbfcab2a2ae20e1b3c4c21b/mjmirza/app-store-compliance\" referrerpolicy=\"no-referrer\"><br>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.<br><br>Language: Shell<br>Stars: 11194<br>Forks: 951",
+      "contentSnippet": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.\nLanguage: Shell\nStars: 11194\nForks: 951",
+      "creator": "mjmirza",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-05T17:58:20.933Z"
+}
