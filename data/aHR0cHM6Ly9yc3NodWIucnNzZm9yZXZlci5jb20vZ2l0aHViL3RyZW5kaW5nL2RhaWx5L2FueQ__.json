@@ -1,0 +1,205 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/daily/any",
+  "title": "Trending repositories on GitHub today · GitHub",
+  "description": "Trending repositories on GitHub today · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=daily&spoken_language_code=",
+  "items": [
+    {
+      "title": "Thysrael/Horizon",
+      "link": "https://github.com/Thysrael/Horizon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/c156868c6859eae384590891ac71372a85574bb447d61286c04aaa68da5333bd/Thysrael/Horizon\" referrerpolicy=\"no-referrer\"><br>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达<br><br>Language: Python<br>Stars: 19160<br>Forks: 2676",
+      "contentSnippet": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\nLanguage: Python\nStars: 19160\nForks: 2676",
+      "creator": "Thysrael",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/55dbebd85f2daf3c7c302a0498fddb17ce761c8f83685877448c90c97a957392/0x0funky/agent-sprite-forge\" referrerpolicy=\"no-referrer\"><br>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.<br><br>Language: Python<br>Stars: 7841<br>Forks: 754",
+      "contentSnippet": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\nLanguage: Python\nStars: 7841\nForks: 754",
+      "creator": "0x0funky",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432\" referrerpolicy=\"no-referrer\"><br>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.<br><br>Language: Python<br>Stars: 172608<br>Forks: 17924",
+      "contentSnippet": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\nLanguage: Python\nStars: 172608\nForks: 17924",
+      "creator": "nextlevelbuilder",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "google/or-tools",
+      "link": "https://github.com/google/or-tools",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f99e2c2008e5fe09281a046932d4050707c7c945958e752993470744b355accd/google/or-tools\" referrerpolicy=\"no-referrer\"><br>Google's Operations Research tools:<br><br>Language: C++<br>Stars: 15104<br>Forks: 2662",
+      "contentSnippet": "Google's Operations Research tools:\nLanguage: C++\nStars: 15104\nForks: 2662",
+      "creator": "google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959\" referrerpolicy=\"no-referrer\"><br>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.<br><br>Language: Python<br>Stars: 12437<br>Forks: 1144",
+      "contentSnippet": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\nLanguage: Python\nStars: 12437\nForks: 1144",
+      "creator": "kalil0321",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "anthropics/claude-code-action",
+      "link": "https://github.com/anthropics/claude-code-action",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/61bcafc754838e57fafc1115374480f2b2028a57e48b33304f82d1da7add499c/anthropics/claude-code-action\" referrerpolicy=\"no-referrer\"><br><br><br>Language: TypeScript<br>Stars: 10915<br>Forks: 2413",
+      "contentSnippet": "Language: TypeScript\nStars: 10915\nForks: 2413",
+      "creator": "anthropics",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc\" referrerpolicy=\"no-referrer\"><br>The Open Standard for Generative UI<br><br>Language: TypeScript<br>Stars: 26543<br>Forks: 1742",
+      "contentSnippet": "The Open Standard for Generative UI\nLanguage: TypeScript\nStars: 26543\nForks: 1742",
+      "creator": "thesysdev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "alibaba/open-code-review",
+      "link": "https://github.com/alibaba/open-code-review",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d\" referrerpolicy=\"no-referrer\"><br>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.<br><br>Language: Go<br>Stars: 61686<br>Forks: 4777",
+      "contentSnippet": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\nLanguage: Go\nStars: 61686\nForks: 4777",
+      "creator": "alibaba",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "google-gemini/demolab",
+      "link": "https://github.com/google-gemini/demolab",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/311b1ff0fb66fc83a18eb43d77c85702eaf4719e77aff56e8ed924b6a93eabbe/google-gemini/demolab\" referrerpolicy=\"no-referrer\"><br>Skills, prompts, and scripts used to build and reproduce Gemini model demos<br><br>Language: JavaScript<br>Stars: 10624<br>Forks: 657",
+      "contentSnippet": "Skills, prompts, and scripts used to build and reproduce Gemini model demos\nLanguage: JavaScript\nStars: 10624\nForks: 657",
+      "creator": "google-gemini",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "future-agi/future-agi",
+      "link": "https://github.com/future-agi/future-agi",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/b16882ae681d991bd1b70eaf48370efee2c1db2ff0038d544b5192bdbf0f2533/future-agi/future-agi\" referrerpolicy=\"no-referrer\"><br>Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.<br><br>Language: Python<br>Stars: 6278<br>Forks: 795",
+      "contentSnippet": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.\nLanguage: Python\nStars: 6278\nForks: 795",
+      "creator": "future-agi",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "sergebulaev/linkedin-skills",
+      "link": "https://github.com/sergebulaev/linkedin-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1210670063/eb04efa1-74b3-4b55-b380-d5fc2a858979\" referrerpolicy=\"no-referrer\"><br>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.<br><br>Language: Python<br>Stars: 7046<br>Forks: 1109",
+      "contentSnippet": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.\nLanguage: Python\nStars: 7046\nForks: 1109",
+      "creator": "sergebulaev",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "meta/astryx",
+      "link": "https://github.com/meta/astryx",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/cd4c7dc37d53225fa1b68d28679fe89d229e1ea07ac550bc23940514bc17a1bf/meta/astryx\" referrerpolicy=\"no-referrer\"><br>An open source design system that's fully customizable and agent ready<br><br>Language: TypeScript<br>Stars: 37708<br>Forks: 2865",
+      "contentSnippet": "An open source design system that's fully customizable and agent ready\nLanguage: TypeScript\nStars: 37708\nForks: 2865",
+      "creator": "meta",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "link": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/6b76dbb82352bcaa48e379b966fca8e65d8510e3eecb4b8c175d20f7edafcb8e/RxinnotRstar/Rxinns-video-museum\" referrerpolicy=\"no-referrer\"><br>收录某些奇怪的视频。<br><br>Language: JavaScript<br>Stars: 6216<br>Forks: 386",
+      "contentSnippet": "收录某些奇怪的视频。\nLanguage: JavaScript\nStars: 6216\nForks: 386",
+      "creator": "RxinnotRstar",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "link": "https://github.com/opendatalab/MinerU",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c\" referrerpolicy=\"no-referrer\"><br>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.<br><br>Language: Python<br>Stars: 86014<br>Forks: 7054",
+      "contentSnippet": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.\nLanguage: Python\nStars: 86014\nForks: 7054",
+      "creator": "opendatalab",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T16:23:42.328Z"
+}

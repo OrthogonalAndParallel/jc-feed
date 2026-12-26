@@ -1,0 +1,219 @@
+{
+  "sourceUrl": "https://rsshub.rssforever.com/github/trending/weekly/any",
+  "title": "Trending repositories on GitHub this week · GitHub",
+  "description": "Trending repositories on GitHub this week · GitHub - Powered by RSSHub",
+  "link": "https://github.com/trending/?since=weekly&spoken_language_code=",
+  "items": [
+    {
+      "title": "google/GNM",
+      "link": "https://github.com/google/GNM",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/2caaef95b3163327192d232db60aceba838262a0556fc9763fa9932c82b87306/google/GNM\" referrerpolicy=\"no-referrer\"><br>An open ecosystem of parametric human models and perception stacks, starting with GNM Head.<br><br>Language: Python<br>Stars: 10093<br>Forks: 933",
+      "contentSnippet": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\nLanguage: Python\nStars: 10093\nForks: 933",
+      "creator": "google",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Leonxlnx/cinetic",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/1e70f417dec5e1de3580a19e64c41f6a0d1f7b743aab550ee08ef291d5b60651/Leonxlnx/cinetic\" referrerpolicy=\"no-referrer\"><br>Cinematic launch films and motion design from code, directed by your coding agent.<br><br>Language: TypeScript<br>Stars: 13506<br>Forks: 840",
+      "contentSnippet": "Cinematic launch films and motion design from code, directed by your coding agent.\nLanguage: TypeScript\nStars: 13506\nForks: 840",
+      "creator": "Leonxlnx",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959\" referrerpolicy=\"no-referrer\"><br>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.<br><br>Language: Python<br>Stars: 12437<br>Forks: 1144",
+      "contentSnippet": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\nLanguage: Python\nStars: 12437\nForks: 1144",
+      "creator": "kalil0321",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "deepseek-ai/3FS",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/e21aa9a2e94f96a87231709c30d74f6f1afa0f662b29cb92cc24be748c6c1df8/deepseek-ai/3FS\" referrerpolicy=\"no-referrer\"><br> A high-performance distributed file system designed to address the challenges of AI training and inference workloads. <br><br>Language: C++<br>Stars: 12861<br>Forks: 1347",
+      "contentSnippet": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads. \nLanguage: C++\nStars: 12861\nForks: 1347",
+      "creator": "deepseek-ai",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/900550981/6c3e722b-017b-4b2c-8472-ab8bc632d9b2\" referrerpolicy=\"no-referrer\"><br>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.<br><br>Language: Rust<br>Stars: 14621<br>Forks: 1072",
+      "contentSnippet": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.\nLanguage: Rust\nStars: 14621\nForks: 1072",
+      "creator": "fastrepl",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "NVIDIA/garak",
+      "link": "https://github.com/NVIDIA/garak",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/13b95495b15fb8953859d20b9923e7fc05a594a35ca84baa9f1450a3890c5be9/NVIDIA/garak\" referrerpolicy=\"no-referrer\"><br>the LLM vulnerability scanner<br><br>Language: Python<br>Stars: 13317<br>Forks: 1953",
+      "contentSnippet": "the LLM vulnerability scanner\nLanguage: Python\nStars: 13317\nForks: 1953",
+      "creator": "NVIDIA",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "HKUDS/Vibe-Trading",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/566fdee42ec17f432b906cb8f51f36b29e6127f8559049d4f48115ad95da3515/HKUDS/Vibe-Trading\" referrerpolicy=\"no-referrer\"><br>\"Vibe-Trading: Your Personal Trading Agent\"<br><br>Language: Python<br>Stars: 43873<br>Forks: 6894",
+      "contentSnippet": "\"Vibe-Trading: Your Personal Trading Agent\"\nLanguage: Python\nStars: 43873\nForks: 6894",
+      "creator": "HKUDS",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "sickn33/agentic-awesome-skills",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/40b8d6763457c942d89578494965a86afe7575f9450c993e2009341293d5ecd4/sickn33/agentic-awesome-skills\" referrerpolicy=\"no-referrer\"><br>3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.<br><br>Language: Python<br>Stars: 55168<br>Forks: 7898",
+      "contentSnippet": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\nLanguage: Python\nStars: 55168\nForks: 7898",
+      "creator": "sickn33",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Thysrael/Horizon",
+      "link": "https://github.com/Thysrael/Horizon",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/c156868c6859eae384590891ac71372a85574bb447d61286c04aaa68da5333bd/Thysrael/Horizon\" referrerpolicy=\"no-referrer\"><br>📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达<br><br>Language: Python<br>Stars: 19160<br>Forks: 2676",
+      "contentSnippet": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达\nLanguage: Python\nStars: 19160\nForks: 2676",
+      "creator": "Thysrael",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "immich-app/immich",
+      "link": "https://github.com/immich-app/immich",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/455229168/ebba3238-9ef5-4891-ad58-a3b0223b12bd\" referrerpolicy=\"no-referrer\"><br>High performance self-hosted photo and video management solution.<br><br>Language: TypeScript<br>Stars: 124228<br>Forks: 8099",
+      "contentSnippet": "High performance self-hosted photo and video management solution.\nLanguage: TypeScript\nStars: 124228\nForks: 8099",
+      "creator": "immich-app",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1087192965/27debc8a-2f0c-46a1-8478-faed2863dc59\" referrerpolicy=\"no-referrer\"><br>from vibe coding to agentic engineering - practice makes claude perfect<br><br>Language: HTML<br>Stars: 76067<br>Forks: 7349",
+      "contentSnippet": "from vibe coding to agentic engineering - practice makes claude perfect\nLanguage: HTML\nStars: 76067\nForks: 7349",
+      "creator": "shanraisshan",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Ray-lea/Argus",
+      "link": "https://github.com/Ray-lea/Argus",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/1415551131/a125a60a-a017-4ffe-92c7-a21cd426dc83\" referrerpolicy=\"no-referrer\"><br>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.<br><br>Language: Rust<br>Stars: 38365<br>Forks: 1247",
+      "contentSnippet": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.\nLanguage: Rust\nStars: 38365\nForks: 1247",
+      "creator": "Ray-lea",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "hacksider/Deep-Live-Cam",
+      "link": "https://github.com/hacksider/Deep-Live-Cam",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/ef8c5684ddfdb2ac3e41652a519fb2eebf818f8b404714fa246a86caae52bbca/hacksider/Deep-Live-Cam\" referrerpolicy=\"no-referrer\"><br>real time face swap and one-click video deepfake with only a single image<br><br>Language: Python<br>Stars: 102397<br>Forks: 14879",
+      "contentSnippet": "real time face swap and one-click video deepfake with only a single image\nLanguage: Python\nStars: 102397\nForks: 14879",
+      "creator": "hacksider",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "mlflow/mlflow",
+      "link": "https://github.com/mlflow/mlflow",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://repository-images.githubusercontent.com/136202695/beb114fb-3a2d-42bc-b7e0-cc7825d5be22\" referrerpolicy=\"no-referrer\"><br>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.<br><br>Language: Python<br>Stars: 30489<br>Forks: 6859",
+      "contentSnippet": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.\nLanguage: Python\nStars: 30489\nForks: 6859",
+      "creator": "mlflow",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    },
+    {
+      "title": "Jakubantalik/transitions.dev",
+      "link": "https://github.com/Jakubantalik/transitions.dev",
+      "pubDate": "",
+      "isoDate": "",
+      "content": "<img src=\"https://opengraph.githubassets.com/f5224dbfd9d0ac1012f435d9aa732799bdcc2b78f8899793ae61e289a9eef6f1/Jakubantalik/transitions.dev\" referrerpolicy=\"no-referrer\"><br>UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.<br><br>Language: HTML<br>Stars: 8134<br>Forks: 379",
+      "contentSnippet": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.\nLanguage: HTML\nStars: 8134\nForks: 379",
+      "creator": "Jakubantalik",
+      "summaries": {
+        "zh": "无法生成摘要。",
+        "en": "Unable to generate summary."
+      },
+      "summary": "无法生成摘要。"
+    }
+  ],
+  "lastUpdated": "2026-12-26T16:23:44.953Z"
+}
